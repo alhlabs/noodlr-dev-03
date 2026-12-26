@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Notes/Notes.csproj" />
+  <Project Path="src/Core/Core.csproj" />
+</Solution>
